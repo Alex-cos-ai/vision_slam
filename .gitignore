@@ -1,0 +1,16 @@
+# ROS 2 build and runtime output
+build/
+install/
+log/
+outputs/
+work/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# RTAB-Map and graph export artifacts
+maps/*.db
+maps/*.db-*
+*.gv
+*.pdf
